@@ -1,0 +1,12 @@
+{
+  "name": "corvusbit-web",
+  "private": true,
+  "description": "Sitio de Corvusbit (corvusbit.com): HTML y CSS estáticos publicados con GitHub Pages.",
+  "scripts": {
+    "validar": "html-validate \"sitio/**/*.html\"",
+    "local": "python -m http.server 4321 --bind 127.0.0.1 --directory sitio"
+  },
+  "devDependencies": {
+    "html-validate": "11.24.0"
+  }
+}
