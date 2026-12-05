@@ -36,6 +36,9 @@ Requisitos: Node 22.22 o más nuevo (para el validador) y Python 3 para el servi
 - **Animaciones**: sólo CSS. Las que dependen del scroll (aparición de secciones, barra de avance, encabezado) usan
   `animation-timeline` dentro de `@supports`, así que donde no existe el contenido se ve fijo. Con "reducir movimiento"
   activado en el sistema no se anima nada.
+- **Caché del CSS**: las páginas enlazan `estilos.css?v=dev` y, al publicar, el CI cambia `dev` por el commit. Así el
+  navegador baja el CSS nuevo junto con el HTML en vez de usar el que tenía guardado. Una página nueva tiene que
+  enlazar el CSS con el mismo `?v=dev`.
 - **Formulario de contacto**: no hay servidor; arma un `mailto:` con el motivo como asunto y el mensaje como cuerpo, y lo
   abre el programa de correo de quien escribe. Por eso la CSP permite `form-action mailto:`.
 

@@ -44,6 +44,11 @@ jobs:
 
       - uses: actions/configure-pages@v6
 
+      # Cada publicación pide el CSS con el commit en la dirección (estilos.css?v=dev → ?v=<commit>): así el
+      # navegador no mezcla el HTML nuevo con un CSS viejo que tenía guardado.
+      - name: Versionar el CSS
+        run: find sitio -name '*.html' -exec sed -i "s/estilos\.css?v=[a-z0-9-]*/estilos.css?v=${GITHUB_SHA::7}/" {} +
+
       - uses: actions/upload-pages-artifact@v5
         with:
           path: sitio
