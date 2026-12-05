@@ -39,3 +39,8 @@ Formato [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); versionado
 - Los servicios se describen por el tipo de solución, sin nombrar tecnologías. El pie sólo muestra ventas@corvusbit.com
   como contacto y no lleva el símbolo ©.
 - «¿Por qué un cuervo?» muestra el cuervo sin fondo, con un halo violeta, en lugar de la escena del bosque.
+
+### Corregido
+
+- Después de publicar, el navegador podía mostrar el HTML nuevo con el CSS viejo que tenía guardado (hasta 10
+  minutos). Ahora cada publicación enlaza el CSS con el commit en la dirección.
