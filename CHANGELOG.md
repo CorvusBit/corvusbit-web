@@ -38,3 +38,4 @@ Formato [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); versionado
 - La política de privacidad usa el encabezado y el pie nuevos.
 - Los servicios se describen por el tipo de solución, sin nombrar tecnologías. El pie sólo muestra ventas@corvusbit.com
   como contacto y no lleva el símbolo ©.
+- «¿Por qué un cuervo?» muestra el cuervo sin fondo, con un halo violeta, en lugar de la escena del bosque.
