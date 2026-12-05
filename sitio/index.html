@@ -3,28 +3,34 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
-    <title>Corvusbit · Software para abogados</title>
-    <meta name="description" content="Corvusbit desarrolla SIGAEJ, el sistema de gestión para abogados que sigue tus expedientes del PJN, ordena la agenda y los honorarios, y te avisa cuando algo cambia. Rosario, Argentina.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'none'; base-uri 'none'; form-action mailto:">
+    <title>Corvusbit · Desarrollo de software a medida en Rosario</title>
+    <meta name="description" content="Corvusbit es un estudio de desarrollo de software de Rosario, Argentina: sistemas web, aplicaciones de escritorio, integraciones y extensiones de navegador. Hoy desarrollamos SIGAEJ, un sistema de gestión para abogados.">
     <link rel="canonical" href="https://corvusbit.com/">
-    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="icon" href="img/icono.png" type="image/png">
+    <link rel="apple-touch-icon" href="img/icono-960.png">
     <link rel="stylesheet" href="estilos.css">
-    <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#0e0b16">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_AR">
     <meta property="og:site_name" content="Corvusbit">
-    <meta property="og:title" content="Corvusbit · Software para abogados">
-    <meta property="og:description" content="SIGAEJ: expedientes del PJN, agenda, honorarios y documentos en un solo lugar.">
+    <meta property="og:title" content="Corvusbit · Desarrollo de software a medida">
+    <meta property="og:description" content="Sistemas web, aplicaciones de escritorio e integraciones desde Rosario, Argentina.">
     <meta property="og:url" content="https://corvusbit.com/">
+    <meta property="og:image" content="https://corvusbit.com/img/redes.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="El cuervo de Corvusbit en pixel art junto al nombre corvusbit">
+    <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "Corvusbit",
         "url": "https://corvusbit.com/",
-        "logo": "https://corvusbit.com/logo.svg",
+        "logo": "https://corvusbit.com/img/icono-960.png",
         "email": "ventas@corvusbit.com",
+        "description": "Estudio de desarrollo de software a medida.",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Rosario",
@@ -36,114 +42,500 @@
   </head>
   <body>
     <a class="saltar" href="#contenido">Ir al contenido</a>
+    <div class="progreso" aria-hidden="true"></div>
 
-    <header class="encabezado">
+    <header class="encabezado noche">
       <div class="contenedor encabezado__fila">
         <a class="marca" href="/" aria-label="Corvusbit, inicio">
-          <svg class="marca__logo" viewBox="0 0 64 64" aria-hidden="true">
-            <path d="M19 15c-6 1-12 3-17 7 6 1 11 1 16 1z"/>
-            <path d="M19 15c3-4 10-5 14-2 3 2 5 6 7 10l22 18-7 2 3 4-14-1c-8 4-18 1-23-6-4-5-5-11-3-17z"/>
-            <path class="marca__patas" d="M30 47v9M36 48v8"/>
-            <rect class="marca__ojo" x="21" y="16" width="3.5" height="3.5"/>
-          </svg>
-          <span class="marca__nombre">corvus<span class="marca__bit">bit</span></span>
+          <img class="marca__cuervo" src="img/cuervo.png" alt="" width="44" height="44">
+          <img class="marca__nombre" src="img/corvusbit.svg" alt="" width="150" height="21">
         </a>
-        <nav aria-label="Secciones">
-          <ul class="menu">
-            <li><a href="#sigaej">SIGAEJ</a></li>
-            <li><a href="#datos">Tus datos</a></li>
-            <li><a href="#contacto">Contacto</a></li>
+        <nav class="menu" aria-label="Secciones">
+          <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#proceso">Cómo trabajamos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#preguntas">Preguntas</a></li>
           </ul>
         </nav>
+        <a class="boton boton--principal boton--chico" href="#contacto">Hablemos</a>
       </div>
     </header>
 
     <main id="contenido">
-      <section class="portada">
-        <div class="contenedor">
-          <p class="volanta">Software para abogados · Rosario, Argentina</p>
-          <h1>Menos tiempo en el portal, más tiempo en el caso.</h1>
-          <p class="portada__bajada">
-            Corvusbit desarrolla SIGAEJ, un sistema de gestión para abogados que sigue tus expedientes del PJN,
-            ordena la agenda y los honorarios, y te avisa cuando algo cambia.
-          </p>
-          <div class="acciones">
-            <a class="boton boton--principal" href="mailto:ventas@corvusbit.com?subject=Quiero%20probar%20SIGAEJ">Quiero probar SIGAEJ</a>
-            <a class="boton" href="#sigaej">Ver qué hace</a>
+      <section class="portada noche" aria-labelledby="titulo-portada">
+        <div class="portada__fondo" aria-hidden="true"></div>
+        <div class="contenedor portada__grilla">
+          <div>
+            <p class="volanta entrar"><span class="volanta__texto">Estudio de desarrollo · Rosario, Argentina</span></p>
+            <h1 id="titulo-portada" class="entrar entrar--2">Software a medida, <span class="resaltado">hecho para durar.</span></h1>
+            <p class="portada__bajada entrar entrar--3">
+              Diseñamos y programamos sistemas web, aplicaciones de escritorio e integraciones para equipos y
+              profesionales que necesitan algo más que una planilla. Código claro, entregas por etapas y tus datos
+              siempre bajo tu control.
+            </p>
+            <div class="acciones entrar entrar--4">
+              <a class="boton boton--principal" href="#contacto">Contanos tu proyecto <span class="boton__flecha" aria-hidden="true">→</span></a>
+              <a class="boton" href="#proceso">Ver cómo trabajamos</a>
+            </div>
+            <ul class="portada__datos entrar entrar--5">
+              <li>Trato directo con quien programa</li>
+              <li>El código y la documentación son tuyos</li>
+              <li>Trabajo remoto con todo el país</li>
+            </ul>
+          </div>
+
+          <div class="escena entrar entrar--3" aria-hidden="true">
+            <div class="escena__aura"></div>
+            <div class="escena__anillo"></div>
+            <div class="escena__cuervo">
+              <img src="img/cuervo.png" alt="" width="384" height="384">
+              <span class="escena__ojo"></span>
+            </div>
+            <span class="escena__bit"></span>
+            <span class="escena__bit"></span>
+            <span class="escena__bit"></span>
+            <span class="escena__bit"></span>
+            <span class="escena__bit"></span>
+            <span class="escena__bit"></span>
+            <span class="escena__bit"></span>
+            <span class="escena__bit"></span>
+            <span class="escena__chip escena__chip--1">Java 25</span>
+            <span class="escena__chip escena__chip--2">Angular</span>
+            <span class="escena__chip escena__chip--3">Spring Boot</span>
           </div>
         </div>
       </section>
 
-      <section id="sigaej" class="seccion">
-        <div class="contenedor">
-          <div class="seccion__titulo">
-            <h2>SIGAEJ</h2>
-            <span class="etiqueta">En desarrollo</span>
+      <section class="tecnologias noche" aria-labelledby="titulo-tecnologias">
+        <h2 id="titulo-tecnologias" class="tecnologias__titulo">Tecnologías con las que trabajamos</h2>
+        <div class="cinta">
+          <div class="cinta__pista">
+            <ul class="cinta__lista">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Angular</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>JavaFX</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+              <li>APIs REST</li>
+              <li>Extensiones de Chrome y Edge</li>
+              <li>Python</li>
+            </ul>
+            <ul class="cinta__lista" aria-hidden="true">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Angular</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>JavaFX</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+              <li>APIs REST</li>
+              <li>Extensiones de Chrome y Edge</li>
+              <li>Python</li>
+            </ul>
           </div>
-          <p class="seccion__bajada">Todo lo de tu trabajo diario en un solo lugar. Cada cuenta es de un abogado y sus datos son sólo suyos.</p>
-          <ul class="tarjetas">
-            <li class="tarjeta">
-              <h3>Expedientes del PJN</h3>
-              <p>Seguimiento de tus causas y consulta automática de novedades, despachos y cédulas.</p>
+        </div>
+      </section>
+
+      <section id="servicios" class="seccion" aria-labelledby="titulo-servicios">
+        <div class="contenedor">
+          <div class="seccion__cabecera revelar">
+            <p class="seccion__volanta">// Servicios</p>
+            <h2 id="titulo-servicios">Qué hacemos</h2>
+            <p class="seccion__bajada">
+              Del primer boceto a la puesta en marcha: entendemos cómo trabajás y construimos la herramienta que te
+              falta, con tecnología probada y pensada para mantenerse por años.
+            </p>
+          </div>
+          <ul class="servicios">
+            <li class="servicio revelar">
+              <span class="icono"><img src="img/iconos/web.svg" alt="" width="24" height="24"></span>
+              <h3>Sistemas web a medida</h3>
+              <p>Aplicaciones de gestión con Java, Spring Boot y Angular: usuarios y permisos, reportes, tableros y
+                los procesos propios de tu negocio.</p>
             </li>
-            <li class="tarjeta">
-              <h3>Agenda</h3>
-              <p>Vencimientos, audiencias y recordatorios, con los días inhábiles y exportación a tu calendario.</p>
+            <li class="servicio revelar">
+              <span class="icono"><img src="img/iconos/escritorio.svg" alt="" width="24" height="24"></span>
+              <h3>Aplicaciones de escritorio</h3>
+              <p>Programas para Windows con JavaFX, con instalador propio y actualización automática, para cuando el
+                navegador no alcanza.</p>
             </li>
-            <li class="tarjeta">
-              <h3>Honorarios</h3>
-              <p>Regulaciones en pesos, UMA o JUS, acuerdos en cuotas, cobros y reparto con colegas.</p>
+            <li class="servicio revelar">
+              <span class="icono"><img src="img/iconos/integraciones.svg" alt="" width="24" height="24"></span>
+              <h3>Integraciones y automatización</h3>
+              <p>Conectamos tus sistemas con APIs, portales y servicios externos para terminar con la carga manual y
+                el copiar y pegar.</p>
             </li>
-            <li class="tarjeta">
-              <h3>Documentos</h3>
-              <p>Escritos armados desde tus plantillas de Word con los datos del caso, en Word o PDF.</p>
+            <li class="servicio revelar">
+              <span class="icono"><img src="img/iconos/extensiones.svg" alt="" width="24" height="24"></span>
+              <h3>Extensiones de navegador</h3>
+              <p>Extensiones para Chrome y Edge que trabajan con la sesión de cada usuario, sin pedirle contraseñas de
+                otros sitios.</p>
             </li>
-            <li class="tarjeta">
-              <h3>Clientes</h3>
-              <p>Ficha completa de cada cliente, contrapartes y aviso de conflicto de intereses.</p>
+            <li class="servicio revelar">
+              <span class="icono"><img src="img/iconos/modernizacion.svg" alt="" width="24" height="24"></span>
+              <h3>Modernización de sistemas</h3>
+              <p>Llevamos sistemas viejos o planillas a una base actual, de a partes, con tests y documentación y sin
+                frenar el día a día.</p>
             </li>
-            <li class="tarjeta">
-              <h3>Escaneos</h3>
-              <p>Lectura del texto de tus escaneos para buscarlos, corregirlos y exportarlos.</p>
+            <li class="servicio revelar">
+              <span class="icono"><img src="img/iconos/soporte.svg" alt="" width="24" height="24"></span>
+              <h3>Mantenimiento y soporte</h3>
+              <p>Correcciones, mejoras y actualizaciones de seguridad para que el sistema siga sano después de la
+                entrega.</p>
             </li>
           </ul>
         </div>
       </section>
 
-      <section id="datos" class="seccion seccion--alterna">
+      <section id="proyectos" class="seccion noche proyectos" aria-labelledby="titulo-proyectos">
         <div class="contenedor">
-          <h2>Cómo cuidamos tus datos</h2>
-          <ul class="puntos">
-            <li>
-              <h3>La consulta al PJN la hace tu navegador</h3>
-              <p>Con tu propia sesión y desde tu conexión. No hace falta dejarnos tu contraseña del portal.</p>
-            </li>
-            <li>
-              <h3>Cada abogado ve sólo lo suyo</h3>
-              <p>Los datos de cada cuenta están separados y las credenciales que guardes, cifradas.</p>
-            </li>
-            <li>
-              <h3>Nada en tu nombre mientras dormís</h3>
-              <p>El sistema actualiza tus causas cuando lo pedís o mientras trabajás, no con consultas nocturnas.</p>
-            </li>
-          </ul>
+          <div class="seccion__cabecera revelar">
+            <p class="seccion__volanta">// Proyectos vigentes</p>
+            <h2 id="titulo-proyectos">En qué estamos trabajando</h2>
+            <p class="seccion__bajada">Además de los desarrollos a medida, construimos productos propios.</p>
+          </div>
+
+          <article class="proyecto revelar" aria-labelledby="titulo-sigaej">
+            <div>
+              <p class="estado">En desarrollo</p>
+              <h3 id="titulo-sigaej" class="proyecto__nombre">SIGAEJ</h3>
+              <p class="proyecto__tipo">Sistema de gestión para abogados</p>
+              <p class="proyecto__descripcion">
+                Sigue los expedientes del PJN, ordena la agenda y los honorarios, y avisa cuando algo cambia. Cada
+                cuenta es de un abogado y sus datos son sólo suyos.
+              </p>
+              <ul class="modulos">
+                <li><strong>Expedientes del PJN</strong>Novedades, despachos y cédulas al día.</li>
+                <li><strong>Agenda</strong>Vencimientos y audiencias con días inhábiles.</li>
+                <li><strong>Honorarios</strong>En pesos, UMA o JUS, con cuotas y cobros.</li>
+                <li><strong>Documentos</strong>Escritos desde tus plantillas de Word.</li>
+                <li><strong>Clientes</strong>Fichas, contrapartes y conflicto de intereses.</li>
+                <li><strong>Escaneos</strong>Texto de tus escaneos para buscarlos.</li>
+              </ul>
+              <ul class="chips" aria-label="Tecnologías de SIGAEJ">
+                <li>Java 25</li>
+                <li>Spring Boot 4</li>
+                <li>Angular 20</li>
+                <li>PostgreSQL 17</li>
+                <li>Extensión Chrome/Edge</li>
+              </ul>
+              <div class="acciones">
+                <a class="boton boton--principal" href="mailto:ventas@corvusbit.com?subject=Quiero%20probar%20SIGAEJ">Quiero probar SIGAEJ <span class="boton__flecha" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+
+            <div class="ventana" aria-hidden="true">
+              <div class="ventana__barra">
+                <span class="ventana__punto"></span>
+                <span class="ventana__punto"></span>
+                <span class="ventana__punto"></span>
+                <span class="ventana__direccion">sigaej.com.ar</span>
+              </div>
+              <div class="ventana__cuerpo">
+                <div class="ventana__lateral">
+                  <span class="linea linea--activa"></span>
+                  <span class="linea linea--media"></span>
+                  <span class="linea"></span>
+                  <span class="linea linea--media"></span>
+                  <span class="linea linea--corta"></span>
+                </div>
+                <div class="ventana__principal">
+                  <span class="linea linea--alta"></span>
+                  <div class="ventana__metricas">
+                    <div class="ventana__metrica"><span class="linea linea--corta"></span><span class="linea linea--alta"></span></div>
+                    <div class="ventana__metrica"><span class="linea linea--corta"></span><span class="linea linea--alta"></span></div>
+                    <div class="ventana__metrica"><span class="linea linea--corta"></span><span class="linea linea--alta"></span></div>
+                  </div>
+                  <div class="ventana__fila"><span class="ventana__marca"></span><span class="linea"></span><span class="ventana__etiqueta"></span></div>
+                  <div class="ventana__fila"><span class="ventana__marca"></span><span class="linea"></span><span class="ventana__etiqueta ventana__etiqueta--violeta"></span></div>
+                  <div class="ventana__fila"><span class="ventana__marca"></span><span class="linea"></span><span class="ventana__etiqueta"></span></div>
+                  <div class="ventana__fila"><span class="ventana__marca"></span><span class="linea"></span><span class="ventana__etiqueta ventana__etiqueta--violeta"></span></div>
+                </div>
+              </div>
+              <div class="aviso">
+                <span class="aviso__icono"></span>
+                <p><strong>Novedad en un expediente</strong><span class="aviso__detalle">Llegó un despacho nuevo del PJN</span></p>
+              </div>
+            </div>
+
+            <ul class="cuidados">
+              <li class="revelar">
+                <h4>La consulta al PJN la hace tu navegador</h4>
+                <p>Con tu propia sesión y desde tu conexión: no hace falta dejarnos tu contraseña del portal.</p>
+              </li>
+              <li class="revelar">
+                <h4>Cada abogado ve sólo lo suyo</h4>
+                <p>Los datos de cada cuenta están separados y las credenciales que guardes, cifradas.</p>
+              </li>
+              <li class="revelar">
+                <h4>Nada en tu nombre mientras dormís</h4>
+                <p>Las causas se actualizan cuando lo pedís o mientras trabajás, no con consultas nocturnas.</p>
+              </li>
+            </ul>
+          </article>
+
+          <a class="proximo revelar" href="#contacto">
+            <span class="proximo__texto">
+              <strong>Tu proyecto puede ser el próximo</strong>
+              <span class="proximo__detalle">Contanos qué necesitás y lo pensamos juntos.</span>
+            </span>
+            <span class="proximo__flecha" aria-hidden="true">→</span>
+          </a>
         </div>
       </section>
 
-      <section id="contacto" class="seccion">
-        <div class="contenedor contacto">
-          <h2>Hablemos</h2>
-          <p>¿Querés probar SIGAEJ cuando esté listo o tenés una consulta? Escribinos.</p>
-          <a class="boton boton--principal" href="mailto:ventas@corvusbit.com">ventas@corvusbit.com</a>
+      <section id="proceso" class="seccion seccion--alterna" aria-labelledby="titulo-proceso">
+        <div class="contenedor">
+          <div class="seccion__cabecera revelar">
+            <p class="seccion__volanta">// Cómo trabajamos</p>
+            <h2 id="titulo-proceso">De la idea al sistema andando, en etapas cortas</h2>
+            <p class="seccion__bajada">
+              Sabés qué vas a recibir, cuándo y cuánto cuesta antes de empezar. Y ves el avance funcionando en cada
+              etapa, no recién al final.
+            </p>
+          </div>
+          <ol class="pasos">
+            <li class="paso revelar">
+              <span class="paso__numero" aria-hidden="true">01</span>
+              <h3>Charla inicial</h3>
+              <p>Nos contás qué necesitás y entendemos cómo trabajás hoy. Sin cargo y sin compromiso.</p>
+            </li>
+            <li class="paso revelar">
+              <span class="paso__numero" aria-hidden="true">02</span>
+              <h3>Propuesta</h3>
+              <p>Alcance, etapas, plazos y precio por escrito, para decidir con todo a la vista.</p>
+            </li>
+            <li class="paso revelar">
+              <span class="paso__numero" aria-hidden="true">03</span>
+              <h3>Desarrollo por etapas</h3>
+              <p>Cada etapa termina con algo que podés probar, y hay lugar para ajustar sobre la marcha.</p>
+            </li>
+            <li class="paso revelar">
+              <span class="paso__numero" aria-hidden="true">04</span>
+              <h3>Puesta en marcha</h3>
+              <p>Instalación, carga de los datos que ya tenés y capacitación para tu equipo.</p>
+            </li>
+            <li class="paso revelar">
+              <span class="paso__numero" aria-hidden="true">05</span>
+              <h3>Acompañamiento</h3>
+              <p>Soporte, mantenimiento y nuevas funciones cuando las necesites.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="nosotros" class="seccion" aria-labelledby="titulo-nosotros">
+        <div class="contenedor nosotros">
+          <figure class="nosotros__imagen revelar">
+            <img src="img/cuervo-bosque.png" alt="El cuervo de Corvusbit en un bosque con niebla, en pixel art" width="384" height="384">
+          </figure>
+          <div class="nosotros__texto">
+            <p class="seccion__volanta">// Nosotros</p>
+            <h2 id="titulo-nosotros">¿Por qué un cuervo?</h2>
+            <p>
+              <em>Corvus</em> es «cuervo» en latín. Los cuervos están entre los animales más inteligentes: observan,
+              planifican y usan herramientas para resolver problemas. Eso es lo que queremos hacer con cada proyecto; el
+              <em>bit</em> es la parte digital.
+            </p>
+            <p>Somos un estudio chico de Rosario, y eso se nota en cómo trabajamos:</p>
+            <ul class="principios">
+              <li class="revelar">
+                <h3>Trato directo</h3>
+                <p>Hablás con quien diseña y programa tu sistema, sin intermediarios.</p>
+              </li>
+              <li class="revelar">
+                <h3>Código que se entiende</h3>
+                <p>Nombres claros, tests y documentación: cualquier desarrollador puede continuarlo.</p>
+              </li>
+              <li class="revelar">
+                <h3>Privacidad desde el diseño</h3>
+                <p>Pedimos sólo los datos necesarios y los protegemos desde la primera línea.</p>
+              </li>
+              <li class="revelar">
+                <h3>Tecnología que dura</h3>
+                <p>Herramientas maduras y con soporte largo, no la moda del momento.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="preguntas" class="seccion seccion--alterna" aria-labelledby="titulo-preguntas">
+        <div class="contenedor preguntas">
+          <div class="seccion__cabecera">
+            <p class="seccion__volanta">// Preguntas frecuentes</p>
+            <h2 id="titulo-preguntas">Sobre contratar un desarrollo</h2>
+            <p class="preguntas__otra">¿No encontrás tu pregunta? <a href="#contacto">Escribinos</a> y te respondemos.</p>
+          </div>
+          <div>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Cuánto cuesta y cómo se paga?</summary>
+              <div class="pregunta__respuesta">
+                <p>Depende del alcance. Después de la primera charla te mandamos una propuesta por escrito con las
+                  etapas, los plazos y el precio de cada una, así conocés el costo antes de empezar.</p>
+                <p>Se paga por etapa, como quede acordado en la propuesta, y cada pago se factura.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Puedo empezar con algo chico?</summary>
+              <div class="pregunta__respuesta">
+                <p>Sí, y lo recomendamos. Arrancamos con una primera versión que resuelva lo más urgente y el sistema
+                  crece desde ahí, sin comprometer todo el presupuesto de entrada.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Cuánto tarda un desarrollo?</summary>
+              <div class="pregunta__respuesta">
+                <p>Un desarrollo chico puede estar listo en pocas semanas. Uno más grande se divide en etapas cortas y
+                  cada una termina con algo que ya podés usar. Los plazos de cada etapa quedan en la propuesta.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Cómo veo el avance?</summary>
+              <div class="pregunta__respuesta">
+                <p>Al terminar cada etapa te mostramos el sistema funcionando y lo probás vos. Durante todo el proyecto
+                  tenés un canal directo con quien lo desarrolla.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Qué pasa si quiero cambiar algo en el camino?</summary>
+              <div class="pregunta__respuesta">
+                <p>Es normal: al ver el sistema andando aparecen ideas nuevas. Las evaluamos juntos; si entran en la
+                  etapa en curso se suman, y si no, se planifican para la siguiente con su costo a la vista.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿De quién es el código?</summary>
+              <div class="pregunta__respuesta">
+                <p>Tuyo. Al terminar te entregamos el código fuente, la documentación y los accesos, para que puedas
+                  seguir con nosotros o con quien elijas. Si preferís, el repositorio está en tu cuenta desde el primer
+                  día.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Firman un acuerdo de confidencialidad?</summary>
+              <div class="pregunta__respuesta">
+                <p>Sí. Antes de que nos compartas información sensible de tu negocio podemos firmar un acuerdo de
+                  confidencialidad (NDA).</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Qué pasa después de la entrega?</summary>
+              <div class="pregunta__respuesta">
+                <p>Podés contratar mantenimiento, por mes o por pedido: corrección de errores, actualizaciones de
+                  seguridad y mejoras. Si preferís que lo continúe tu equipo, le dejamos todo documentado.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Pueden continuar un sistema que ya tengo?</summary>
+              <div class="pregunta__respuesta">
+                <p>Sí. Lo revisamos, te contamos en qué estado está y proponemos cómo mantenerlo, mejorarlo o migrarlo
+                  de a partes sin frenar tu trabajo.</p>
+              </div>
+            </details>
+            <details class="pregunta" name="preguntas">
+              <summary>¿Trabajan con clientes de otras ciudades?</summary>
+              <div class="pregunta__respuesta">
+                <p>Sí. Trabajamos de forma remota con clientes de todo el país, y si estás en Rosario o cerca también nos
+                  podemos reunir en persona.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="seccion noche contacto" aria-labelledby="titulo-contacto">
+        <div class="contenedor contacto__grilla">
+          <div class="contacto__texto revelar">
+            <p class="seccion__volanta">// Contacto</p>
+            <h2 id="titulo-contacto">Hablemos de tu proyecto</h2>
+            <p>
+              Contanos qué necesitás, aunque sea una idea suelta. Te respondemos dentro de los dos días hábiles para
+              coordinar una primera charla, sin cargo.
+            </p>
+            <ul class="canales">
+              <li>
+                <span class="canales__etiqueta">Proyectos y presupuestos</span>
+                <a href="mailto:ventas@corvusbit.com">ventas@corvusbit.com</a>
+              </li>
+              <li>
+                <span class="canales__etiqueta">Soporte de SIGAEJ</span>
+                <a href="mailto:soporte@sigaej.com.ar">soporte@sigaej.com.ar</a>
+              </li>
+              <li>
+                <span class="canales__etiqueta">Privacidad y datos personales</span>
+                <a href="mailto:privacidad@corvusbit.com">privacidad@corvusbit.com</a>
+              </li>
+              <li>
+                <span class="canales__etiqueta">Dónde estamos</span>
+                <span>Rosario, Santa Fe, Argentina · remoto con todo el país</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="formulario revelar" action="mailto:ventas@corvusbit.com" method="get">
+            <h3>Escribinos</h3>
+            <label for="motivo">¿En qué te podemos ayudar?</label>
+            <select id="motivo" name="subject">
+              <option>Quiero cotizar un desarrollo</option>
+              <option>Quiero probar SIGAEJ</option>
+              <option>Mantenimiento de un sistema que ya tengo</option>
+              <option>Otra consulta</option>
+            </select>
+            <label for="mensaje">Contanos un poco más</label>
+            <textarea id="mensaje" name="body" rows="6" required placeholder="Qué necesitás resolver, para cuándo y cómo preferís que te contactemos."></textarea>
+            <button class="boton boton--principal" type="submit">Preparar el correo <span class="boton__flecha" aria-hidden="true">→</span></button>
+            <p class="formulario__nota">
+              Se abre tu programa de correo con el mensaje listo para enviar: esta página no guarda nada. Si no se abre,
+              escribinos a <a href="mailto:ventas@corvusbit.com">ventas@corvusbit.com</a>.
+            </p>
+          </form>
         </div>
       </section>
     </main>
 
-    <footer class="pie">
-      <div class="contenedor pie__fila">
+    <footer class="pie noche">
+      <div class="contenedor pie__grilla">
+        <div class="pie__marca">
+          <a class="marca" href="/" aria-label="Corvusbit, inicio">
+            <img class="marca__cuervo" src="img/cuervo.png" alt="" width="44" height="44">
+            <img class="marca__nombre" src="img/corvusbit.svg" alt="" width="150" height="21">
+          </a>
+          <p>Estudio de desarrollo de software a medida. Rosario, Santa Fe, Argentina.</p>
+        </div>
+        <nav aria-label="Secciones del sitio">
+          <p class="pie__titulo">Sitio</p>
+          <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#proceso">Cómo trabajamos</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="pie__titulo">Legal</p>
+          <ul>
+            <li><a href="privacidad/agente-pjn/">Privacidad de SIGAEJ - Agente del PJN</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="pie__titulo">Contacto</p>
+          <ul>
+            <li><a href="mailto:ventas@corvusbit.com">ventas@corvusbit.com</a></li>
+            <li><a href="mailto:soporte@sigaej.com.ar">soporte@sigaej.com.ar</a></li>
+            <li><a href="mailto:privacidad@corvusbit.com">privacidad@corvusbit.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="contenedor pie__final">
         <span>© 2026 Corvusbit</span>
-        <a href="privacidad/agente-pjn/">Privacidad de SIGAEJ - Agente del PJN</a>
-        <span>Rosario, Santa Fe, Argentina</span>
+        <span>Hecho en Rosario, con Java y un cuervo.</span>
       </div>
     </footer>
   </body>
