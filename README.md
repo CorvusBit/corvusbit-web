@@ -19,7 +19,7 @@ Requisitos: Node 22.22 o más nuevo (para el validador) y Python 3 para el servi
 | Ruta | Qué es |
 |---|---|
 | `sitio/` | Lo que se publica, tal cual: `index.html`, `estilos.css`, `robots.txt`, `sitemap.xml` |
-| `sitio/img/` | Pixel art de la marca: el cuervo (`cuervo.png`, `cuervo-bosque.png`), el ícono de la pestaña (`icono*.png`), el nombre (`corvusbit.svg`), los íconos de servicios (`iconos/`) y la imagen para redes (`redes.png`) |
+| `sitio/img/` | Pixel art de la marca: el cuervo sin fondo (`cuervo.png`), el ícono de la pestaña (`icono*.png`), el nombre (`corvusbit.svg`), los íconos de servicios (`iconos/`) y la imagen para redes (`redes.png`) |
 | `sitio/privacidad/` | Políticas de privacidad que piden las tiendas de extensiones |
 | `herramientas/pixel_art.py` | Genera `corvusbit.svg`, `iconos/` y `redes.png` a partir de dibujos en texto |
 | `.github/workflows/sitio.yml` | Valida el HTML en cada PR y push; publica en GitHub Pages sólo desde `main` |
@@ -30,7 +30,7 @@ Requisitos: Node 22.22 o más nuevo (para el validador) y Python 3 para el servi
 - **Colores**: los violetas del cuervo, declarados una sola vez en `:root` de `sitio/estilos.css` con `light-dark()`.
   Las secciones con clase `noche` (encabezado, portada, proyectos, contacto y pie) son siempre oscuras; el resto sigue
   el tema claro u oscuro del sistema.
-- **Pixel art**: `cuervo.png` y `cuervo-bosque.png` son los dibujos finales del logo (96x96) y se agrandan sólo a
+- **Pixel art**: `cuervo.png` es el dibujo final del logo (96x96, sin fondo) y se agranda sólo a
   escala entera con `image-rendering: pixelated`. Para cambiar un ícono o el nombre, editá su dibujo en
   `herramientas/pixel_art.py` y corré `python herramientas/pixel_art.py` (necesita `pip install pillow`).
 - **Animaciones**: sólo CSS. Las que dependen del scroll (aparición de secciones, barra de avance, encabezado) usan
