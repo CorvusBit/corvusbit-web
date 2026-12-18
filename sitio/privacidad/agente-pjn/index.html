@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
     <title>Privacidad de SIGAEJ - Agente del PJN · Corvusbit</title>
-    <meta name="description" content="Qué datos trata la extensión SIGAEJ - Agente del PJN, para qué y dónde quedan.">
+    <meta name="description" content="Qué datos trata la extensión SIGAEJ - Agente del PJN (PJN y ANSES), para qué y dónde quedan.">
     <link rel="canonical" href="https://corvusbit.com/privacidad/agente-pjn/">
     <link rel="icon" href="../../img/icono.png" type="image/png">
     <link rel="apple-touch-icon" href="../../img/icono-960.png">
@@ -28,18 +28,24 @@
     <main id="contenido">
       <article class="contenedor legal">
         <h1>Política de privacidad de «SIGAEJ - Agente del PJN»</h1>
-        <p class="legal__vigencia">Vigente desde el 5 de diciembre de 2026.</p>
+        <p class="legal__vigencia">Vigente desde el 18 de diciembre de 2026.</p>
 
         <p>«SIGAEJ - Agente del PJN» es una extensión para Chrome y Edge que publica Corvusbit, que también desarrolla
           SIGAEJ. Esta página explica qué datos trata la extensión, para qué y dónde quedan. Lo que SIGAEJ hace después
           con los datos de tu cuenta se rige por las condiciones de SIGAEJ.</p>
 
         <h2>Para qué sirve</h2>
-        <p>Mantiene al día en tu cuenta de SIGAEJ tus causas del Poder Judicial de la Nación (PJN), usando la sesión del PJN
-          de tu propio navegador: los pedidos al PJN salen de tu conexión, como cuando consultás a mano. Trabaja sólo
-          mientras tengas abierta una página del PJN (portalpjn.pjn.gov.ar o scw-beta.pjn.gov.ar).</p>
-        <p>No es una aplicación oficial del Poder Judicial de la Nación ni está afiliada a él. Usás tu propio usuario del
-          PJN, sujeto a sus condiciones de uso.</p>
+        <p>Trae a tu cuenta de SIGAEJ la información de tus casos que está en los portales que usás, con la sesión de tu
+          propio navegador: los pedidos salen de tu conexión, como cuando consultás a mano.</p>
+        <ul>
+          <li><strong>El Poder Judicial de la Nación (PJN)</strong>: mantiene al día tus causas mientras dure tu sesión del
+            PJN. Revisa cada 2 minutos si tenés abierta una página del PJN y, si no, cada 10 minutos en el horario de trabajo
+            que fija SIGAEJ. Si cerrás tu sesión del PJN, deja de consultar.</li>
+          <li><strong>ANSES, sólo si la activás</strong>: cuando pedís en SIGAEJ los recibos de haberes o la historia laboral
+            de un cliente, la extensión los trae de Mi ANSES con la sesión que abrís con los datos de ese cliente.</li>
+        </ul>
+        <p>No es una aplicación oficial del Poder Judicial de la Nación ni de ANSES, ni está afiliada a ellos. Usás tu propio
+          usuario del PJN, y en ANSES los datos de ingreso de tu cliente, sujetos a las condiciones de uso de cada sitio.</p>
 
         <h2>Qué datos trata y dónde quedan</h2>
         <ul>
@@ -56,28 +62,43 @@
           <li><strong>El ingreso automático, sólo si lo activás</strong>: tu CUIT y tu contraseña del PJN quedan
             cifrados (AES-GCM de 256 bits) en el almacenamiento de la extensión, y la clave para abrirlos la guarda SIGAEJ,
             también cifrada. Ninguna de las dos mitades sirve sola. Se usan únicamente para volver a ingresar al PJN
-            cuando tu sesión vence; si el PJN rechaza la contraseña, se borran las dos.</li>
-          <li><strong>El estado de la última revisión</strong> (hora y resultado), para mostrártelo en la ventana de la
-            extensión.</li>
+            cuando tu sesión vence, si tenés abierta una página del PJN o pediste algo en SIGAEJ; si el PJN rechaza la
+            contraseña, se borran las dos.</li>
+          <li><strong>Los datos de ANSES de tu cliente, sólo si activás ANSES y los pedís en SIGAEJ</strong>: ingresás
+            vos en la página de ANSES con el CUIL y la clave de tu cliente; la extensión no ve ni guarda esa clave. Con esa
+            sesión lee los recibos de haberes (montos, conceptos y su PDF) o la historia laboral (empleos, remuneraciones,
+            aportes y su PDF), los envía tal cual a tu cuenta de SIGAEJ, por HTTPS, y no los guarda. Si la sesión abierta
+            es de otra persona que el cliente que elegiste, no se guarda nada. Al terminar, cierra la sesión de ANSES.</li>
+          <li><strong>El registro de actividad</strong>: lo que trajo cada revisión, los problemas y lo que cambiaste en las
+            opciones, sólo en tu navegador,
+            durante 30 días y hasta 100 renglones. Guarda el número de cada causa, nunca los nombres de las partes, y de
+            ANSES sólo qué trajo, sin guardar de qué persona.</li>
+          <li><strong>El estado de la última revisión</strong> (hora y resultado) y el avance de lo que está haciendo,
+            para mostrártelos en la ventana de la extensión y sobre la página del portal.</li>
         </ul>
 
         <h2>Qué no hace</h2>
         <ul>
-          <li>No lee cookies, tu historial ni el contenido de otras pestañas, y no corre código dentro de ninguna
-            página.</li>
-          <li>Sólo se comunica con el PJN (sso, portalpjn, scw-beta y api de pjn.gov.ar) y con SIGAEJ
-            (sigaej.com.ar).</li>
+          <li>No lee cookies, tu historial ni el contenido de las páginas que visitás.</li>
+          <li>Lo único que pone en una página es el aviso de su avance: una tarjeta sobre la página del PJN o de ANSES que
+            dice qué está haciendo la extensión. La página no puede leer ese aviso ni comunicarse con él, y la extensión no
+            lee ni cambia nada de la página.</li>
+          <li>Sólo se comunica con el PJN (sso, portalpjn, scw-beta y api de pjn.gov.ar), con ANSES
+            (servicioscorp.anses.gob.ar) si la activás, y con SIGAEJ (sigaej.com.ar).</li>
           <li>No usa analítica, publicidad ni rastreadores.</li>
-          <li>No vende ni comparte tus datos con terceros, ni los usa para otra cosa que mantener tus causas al día en
-            SIGAEJ. El uso de la información que recibe la extensión cumple con la Política de datos de usuario de la
-            Chrome Web Store, incluidos sus requisitos de uso limitado.</li>
+          <li>No vende ni comparte tus datos ni los de tus clientes con terceros, ni los usa para otra cosa que traer a tu
+            cuenta de SIGAEJ la información de tus casos. El uso de la información que recibe la extensión cumple con la
+            Política de datos de usuario de la Chrome Web Store, incluidos sus requisitos de uso limitado.</li>
         </ul>
 
         <h2>Cómo borrar tus datos</h2>
         <ul>
-          <li>En las opciones de la extensión, «Desvincular este navegador» borra el token y la credencial guardada.
-            También podés revocar el navegador desde SIGAEJ, en Accesos a portales → Navegador para el PJN.</li>
+          <li>En las opciones de la extensión, «Desvincular este navegador» borra el token, la credencial guardada y el
+            registro de actividad. También podés revocar el navegador desde SIGAEJ, en Accesos a portales → Navegador para
+            el PJN.</li>
           <li>«Borrar la credencial guardada» quita sólo el ingreso automático, y su clave en SIGAEJ.</li>
+          <li>«Borrar el registro» quita el registro de actividad.</li>
+          <li>El permiso sobre ANSES se puede quitar en los detalles de la extensión, en la configuración del navegador.</li>
           <li>Al desinstalar la extensión, el navegador borra todo lo que guardaba.</li>
         </ul>
 
